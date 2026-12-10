@@ -2,7 +2,6 @@ class Tuna < Formula
   desc "CLI guitar tuner"
   homepage "https://github.com/goodpals/tuna"
   url "https://github.com/goodpals/tuna/archive/refs/tags/v0.1.0.tar.gz"
-  version "0.1.0"
   sha256 "1e5d22f66fd8b5074398a8e5dfd33127e5e8bbf4cb0b379f367e57f8ca6f00db"
   license "GPL-3.0-or-later"
   head "https://github.com/goodpals/tuna.git", branch: "main"
