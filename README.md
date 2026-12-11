@@ -18,5 +18,5 @@ This section is just for Alex/Cal/Steve so we don't forget.
 - Run `bin/bump Formula/something.rb x.y.z`
 - Make a PR for this with name like '<formula> x.y.z'
 - Wait for CI to pass
-- Add the `pr-pull` label
-- The bot will bottle and merge for you, don't need to do anything else, do not merge or close manually after adding the label!
+- Trigger the `brew pr-pull` workflow with the PR number (Actions → `brew pr-pull` → Run workflow, or `gh workflow run` interactively, or `gh workflow run publish.yml -f pull_request=<num>`).
+- The bot will bottle, push to `main`, and close the PR—don't merge or close it manually, do not merge or close manually after adding the label!
