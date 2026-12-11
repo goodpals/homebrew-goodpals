@@ -1,11 +1,22 @@
-# Goodpals Goodpals
+# Goodpals brew tap
 
 ## How do I install these formulae?
-
 `brew install goodpals/goodpals/<formula>`
 
-Or `brew tap goodpals/goodpals` and then `brew install <formula>`.
+## What's in here?
+| Name | Status | Description |
+| --- | --- | --- |
+| [`simcleaner`](https://github.com/goodpals/simcleaner) | Good | CLI tool for cleaning iOS simulator devices & runtimes |
+| [`yot`](https://github.com/goodpals/ye_olde_todos) | Good | Ye Olde Todos: tool for finding todo comments in code and sorting them by age |
+| [`tuna`](https://github.com/goodpals/tuna) | WIP | CLI guitar tuner |
+| [`barcoder`](https://github.com/goodpals/barcoder) | Inactive | Simple CLI barcode generator |
 
-## Documentation
+## Updating formulae (maintainer instructions)
+This section is just for Alex/Cal/Steve so we don't forget.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+- Make sure the tool's repo has a release+tag
+- Run `bin/bump Formula/something.rb x.y.z`
+- Make a PR for this with name like '<formula> x.y.z'
+- Wait for CI to pass
+- Add the `pr-pull` label
+- The bot will bottle and merge for you, don't need to do anything else, do not merge or close manually after adding the label!
