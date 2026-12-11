@@ -6,6 +6,11 @@ class Simcleaner < Formula
   license "AGPL-3.0"
   head "https://github.com/goodpals/simcleaner.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/goodpals/homebrew-goodpals/releases/download/simcleaner-1.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "382c3eba4baf5de27e69dd6fcfb695f864dc91bfee9533f9060e9a6de0a7e6fd"
+  end
+
   depends_on "rust" => :build
   depends_on :macos # obv only works with mac since it needs xcode
 
